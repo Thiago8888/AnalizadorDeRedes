@@ -16,10 +16,7 @@ Sistema embebido de monitoreo y análisis de parámetros eléctricos en tiempo r
 - [Hardware y Componentes (BOM)](#-hardware-y-componentes-bom)
 - [Pinout y Conexiones](#-pinout-y-conexiones)
 - [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Instalación y Configuración](#-instalación-y-configuración)
-- [Telemetría MQTT](#-telemetría-mqtt)
-- [Interfaz SCADA (Node-RED)](#-interfaz-scada-node-red)
-- [Autor](#-autor)
+  
 
 ---
 
